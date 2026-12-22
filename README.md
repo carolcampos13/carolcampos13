@@ -14,14 +14,6 @@ Uno a mentalidade de melhoria contínua e resolução de problemas à construç�
 
 ---
 
-### 🚀 Projetos em Destaque
-
-* 🎙️ **[English Voice Buddy](https://github.com/carolcampos13/english-voice-buddy):** Tutor de conversação e pronúncia em inglês com IA multimodal (`gemini-2.5-flash`), processamento direto de áudio do microfone e interface em Streamlit.
-* 📚 **[Resolve+](https://faculdade.vezeki.com.br:8443/)(USF - Em andamento):** Coordenação da esteira de IA na plataforma educacional de exatas, utilizando LLMs para estruturação didática e sínteses conceituais.
-* 🤖 **[Prompt Engineering & LLM Labs](https://github.com/carolcampos13):** (Em breve) Repositório com casos práticos de engenharia de prompts sistemática, esquemas JSON validados e rotinas de avaliação de consistência.
-
----
-
 ### 🛠️ Tecnologias & Ferramentas
 
 * **Linguagens & Dados:** Python (Scripts, automação e dados), SQL (Modelagem relacional), C (Estruturas fundamentais).
